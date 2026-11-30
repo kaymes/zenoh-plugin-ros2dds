@@ -22,7 +22,7 @@ r2r = "0.9.5"
 serde = "1.0.219"
 serde_derive = "1.0.219"
 serde_json = "1.0.142"
-tokio = { version = "1.47.1", default-features = false } # Default features are disabled due to some crates' requirements
+tokio = { version = "1.47.1", default-features = false, features = ["sync"] } # Default features are disabled due to some crates' requirements
 zenoh = { git = "https://github.com/eclipse-zenoh/zenoh.git", branch = "main", features = [
   "plugins",
   "unstable",
